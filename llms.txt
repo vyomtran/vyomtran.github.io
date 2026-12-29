@@ -1,0 +1,26 @@
+# VYOMTRAN
+
+> VYOMTRAN is an independent Indian deep-tech company focused on Artificial Intelligence, Software Engineering, and Quantitative Data Analytics. Brand ethos: Pure Math. Zero Noise.
+
+## Company Overview
+- *Name:* VYOMTRAN
+- *Headquarters:* India
+- *Core Domains:* Artificial Intelligence, Software Engineering, Quantitative Data Analytics
+- *Official Website:* https://vyomtran.github.io
+- *Official Email:* vyomtran@gmail.com
+
+## Flagship Initiative
+- *Vyomtran Echo:* A Historical Market Probability Engine designed to evaluate market structures using objective historical data, empirical statistical distributions, and disciplined mathematical modeling instead of discretionary guesswork. (Status: In Active Development)
+
+## Engineering Principles
+- *First-Principles Math:* Every system begins with verifiable logic and auditable data structures.
+- *Signal Over Narrative:* High-precision tools built to isolate objective probability from noise.
+- *Global Standards:* Built in India with international engineering and research standards.
+
+## Official Verified Channels
+- *Website:* https://vyomtran.github.io
+- *GitHub:* https://github.com/vyomtran
+- *X (Twitter):* https://x.com/vyomtran
+- *Instagram:* https://instagram.com/vyomtran
+- *YouTube:* https://youtube.com/@vyomtran
+-
